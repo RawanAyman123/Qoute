@@ -1,0 +1,21 @@
+body{
+    background-color: #EBE8DB;
+}
+h1{
+    font-weight: 700;
+    font-size: 80px;
+    color: #3D0301;
+
+}
+p{
+    font-weight: 400;
+    font-size: 35px;
+}
+button{
+    background-color:  #B03052 !important;
+    border: none !important;
+}
+button:hover{
+    background-color: #D76C82 !important;
+    border: black !important;
+}
